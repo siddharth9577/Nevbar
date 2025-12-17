@@ -1,0 +1,53 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgb(246, 252, 252);
+
+}
+/* Home page css */
+.nav {
+  background-color: #202020;
+  height: 36px;
+  
+}
+a{
+  text-decoration: none;
+  color: aliceblue;
+  font-size: 26px;
+  
+  margin-left: 198px;
+}
+a:hover{
+  color: rgb(119, 178, 200);
+}
+
+/* Contact page css */
+
+.d2{
+  background-color: rgb(77, 239, 239);
+  height: 320px;
+  width: 380px;
+  margin-left: 530px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px black;
+  border: 1px solid rgb(66, 63, 63);
+}
+input{
+   width: 260px;
+}
+#E{
+  width: 287px;  
+}
+#p{
+  width: 230px;
+}
+footer{
+  background-color: #202020;
+  color: aliceblue;
+  text-align: center;
+  margin-top: 740px;
+  font-size: 17px;
+  height: 36px;
+}
+
+/* Contact page css */
